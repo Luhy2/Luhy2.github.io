@@ -4,9 +4,9 @@
     <title>Welcome to my world~</title>
     <url>/2024/05/06/hello-world/</url>
     <content><![CDATA[<p>Welcome to Myblog ! </p>
-<h2 id="About-me"><a href="#About-me" class="headerlink" title="About me"></a>About me</h2><p>My nickname is YuexingL. This website is used to save some interesting memories and technical files about my research field.</p>
-<p>If you want to know more about me, please open the link page. Feel free to contact me if something confuses.</p>
-<p>Hope you enjoy it.</p>
+<h2 id="About-me"><a href="#About-me" class="headerlink" title="About me"></a>About me</h2><p>​	My nickname is YuexingL. This website is used to save some interesting memories and technical files about my research field.</p>
+<p>​	If you want to know more about me, please open the link page. Feel free to contact me if something confuses.</p>
+<p>​	Hope you enjoy it.</p>
 <p><img  
                      lazyload
                      src="/images/loading.svg"
@@ -14,7 +14,7 @@
                       alt="让世界为奇迹倾倒！大V老师镇楼"
                 ></p>
 <center>
-    <font size=15>
+    <font size=12>
     <b>
     <font face="楷体">
     <font style=background:orange>
@@ -26,5 +26,8 @@
 </center>
 
 ]]></content>
+      <tags>
+        <tag>Intro.</tag>
+      </tags>
   </entry>
 </search>
