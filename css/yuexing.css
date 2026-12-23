@@ -1,0 +1,263 @@
+/* Keep the original banner, with legible controls in both modes. */
+#posts .navbar-container { background-color: rgba(12, 16, 24, .62) }
+#posts .navbar-content, .home-banner-container {
+  --first-text-color: #fff;
+  --default-text-color: #f7f8fb;
+  --primary-color: #ffd1ad;
+}
+#posts .navbar-content .sub-menu {
+  --default-text-color: var(--link-color);
+  --primary-color: var(--link-color);
+}
+.home-banner-container .description { text-shadow: 0 2px 10px #0009 }
+.home-banner-container .posts-link, .home-banner-container .social-contacts {
+  background: rgba(20, 24, 34, .65);
+}
+.home-content-container .home-article-list .home-article-item .home-article-content,
+.home-article-content.markdown-body p {
+  text-align: start;
+  line-height: 1.8;
+  margin: 0;
+}
+.tagcloud-container .tagcloud-content .tag-list li a[data-weight] { filter: none }
+.article-content :is(h2,h3) { scroll-margin-top: 5rem }
+
+/* Conversation transcript. Keep names attached to the following paragraph. */
+h1.dialogue-title {
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  line-height: 1.45;
+  text-wrap: balance;
+}
+.article-content.dialogue p {
+  text-align: start;
+  line-height: 1.95;
+  margin: .8em 0;
+}
+.article-content.dialogue p:has(> em:only-child) {
+  color: var(--third-text-color);
+  font-size: .93em;
+}
+.article-content.dialogue p em { font-style: normal }
+.article-content.dialogue h2 {
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+  margin: 2.5em 0 .9em;
+  line-height: 1.5;
+  break-after: avoid;
+}
+.article-content.dialogue .speaker {
+  margin: 1.6em 0 .3em;
+  line-height: 1.3;
+  break-after: avoid;
+}
+.article-content.dialogue .speaker strong {
+  border-left: 3px solid #527ca7;
+  color: var(--first-text-color);
+  padding-left: .6em;
+}
+.article-content.dialogue .speaker + p { margin-top: .35em }
+.article-content.dialogue h2 + .speaker { margin-top: .85em }
+h1.dialogue-title span { display: inline-block; white-space: nowrap }
+@media (max-width: 480px) {
+  h1.dialogue-title { font-size: clamp(1.3rem, 6.8vw, 1.7rem) }
+  .article-content.dialogue p { line-height: 1.85 }
+}
+.chapter-list { display:none; margin-top:1.25rem }
+.chapter-list summary { cursor:pointer; font-size:.95rem; color:var(--third-text-color) }
+.chapter-list ol { padding: .5rem 0 0 1.4em; margin:0 }
+.chapter-list li { list-style:decimal; padding-left:.25em; color:var(--third-text-color) }
+.chapter-list a { display:block; line-height:2.5; color:var(--first-text-color); text-decoration:none }
+.chapter-list a:hover { text-decoration:underline }
+@media (max-width: 768px) {
+  .chapter-list { display:block }
+  .post-page-container .article-content-container .article-content.dialogue {
+    margin-top:1.2rem;
+    padding-right:max(2.4rem, 24px);
+  }
+  .page-container:has(.dialogue) .right-side-tools-container { right:3px }
+  .page-container:has(.dialogue) .right-bottom-tools {
+    width:30px;
+    font-size:1rem;
+    border-radius:9px;
+  }
+}
+
+/* Reading editions and the shared two-page letter. */
+.article-content.dialogue .speaker[data-name="Astra"] strong { border-color: #c47949 }
+.edition-links, .story-jumps {
+  display:flex;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap: .5em 1.45em;
+  font-size:.95rem;
+}
+.article-content-container .edition-links { margin:1.8rem 2rem 0 }
+.edition-links { border-bottom:1px solid var(--rule,var(--border-color)) }
+.edition-links a, .story-jumps a {
+  text-decoration:none;
+  color:var(--third-text-color);
+  line-height:2;
+  padding: .2em 0;
+}
+.edition-links a:last-child { margin-left:auto }
+.edition-links a[aria-current], .edition-links a:hover, .story-jumps a:hover {
+  color:var(--first-text-color);
+  box-shadow:inset 0 -2px #c47949;
+}
+.edition-links a[aria-current] { font-weight:600 }
+.story-jumps { gap:.3em 1.2em; font-size:.92rem }
+.story-jumps a { color:var(--first-text-color); border-bottom:1px solid var(--border-color) }
+.story-jumps a:last-child::before, .edition-links a:last-child::before {
+  content:"✉"; margin-right:.33em; font-family:system-ui,sans-serif;
+}
+@media (max-width: 768px) {
+  .article-content-container .edition-links { margin:1.4rem .5rem 0 }
+  .edition-links { gap:.15em 1em }
+}
+.letter-pages { margin:1.6em 0 }
+.letter-pages summary {
+  cursor:pointer;
+  display:grid;
+  align-items:center;
+  grid-template-columns:1fr auto;
+  padding:1em 1.2em;
+  line-height:1.6;
+  font-size:1rem;
+  border-radius:10px;
+  border:1px solid #b88b5b55;
+  background:rgba(198,148,89,.09);
+  list-style:none;
+}
+.letter-pages summary::-webkit-details-marker { display:none }
+.letter-pages summary span { font-weight:600; color:var(--first-text-color) }
+.letter-pages summary small { grid-column:1; color:var(--third-text-color) }
+.letter-pages summary::after {
+  content:"展开 ＋";
+  grid-area:1/2/3/3;
+  font-size:.85rem;
+  color:var(--third-text-color);
+}
+.letter-pages[open] summary::after { content:"收起 −" }
+.letter-pages figure { margin:1.25em 0 }
+.article-content.dialogue .letter-pages figure img {
+  width:100%; height:auto; display:block; margin:0 auto; cursor:zoom-in; border-radius:6px;
+}
+.letter-pages figcaption { text-align:center; font-size:.86em; color:var(--third-text-color); padding:.55em }
+body:has(.letter-view[open]) { overflow:hidden }
+dialog.letter-view {
+  position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none;
+  margin:auto; background:#141519; color:white; border:0; padding:0;
+  box-sizing:border-box;
+}
+.letter-view[open] { display:flex; flex-direction:column }
+.letter-view form {
+  display:flex; align-items:center; justify-content:center; gap:clamp(4px,1.5vw,1em);
+  padding:.5rem .2rem; font:14px system-ui,sans-serif;
+}
+.letter-view button {
+  font:inherit; color:white; padding:10px 8px; background:#33373c;
+  border:0; border-radius:6px; cursor:pointer;
+}
+.letter-view button:disabled { opacity:.45; cursor:default }
+.letter-view div { flex:1; overflow:auto; overscroll-behavior:contain }
+.letter-view div img { display:block; margin:auto; height:100%; width:100%; object-fit:contain; cursor:zoom-in }
+.letter-view div img.enlarged { width:max(1150px,100%); height:auto; max-width:none; cursor:zoom-out }
+
+/* Keep the longer chapter titles readable in the Redefine sidebar. */
+.post-page-container:has(.dialogue) .post-toc .nav-item {
+  white-space:normal;
+  line-height:1.55;
+  padding:.32em 0;
+  text-wrap:pretty;
+}
+.post-page-container:has(.dialogue) .post-toc .nav-link { display:block }
+.post-page-container:has(.dialogue) .post-toc .nav-item a > span:first-child::before { height:1.35rem }
+.post-page-container .chapter-list summary::after { content:'＋'; float:right }
+.post-page-container .chapter-list[open] summary::after { content:'−' }
+@media (max-width: 768px) {
+  .article-content-container:has(.dialogue) .article-meta-info .article-meta-item { white-space:nowrap }
+}
+
+/* Each series has a title, epigraph and its own article links. */
+.home-content-container .home-article-list .home-article-item.series-card {
+  padding:clamp(1.45rem,3vw,2rem);
+  scroll-margin-top:5rem;
+}
+.series-line, .series-mark, .reading-order small {
+  display:flex; align-items:baseline; justify-content:space-between; gap:.5rem;
+  font-size:.83rem; color:var(--third-text-color); line-height:1.65;
+}
+.series-line time { font-variant-numeric:tabular-nums; white-space:nowrap }
+.series-line::before {
+  content:""; width:1.5rem; height:2px; background:#bc7747;
+  align-self:center; flex-shrink:0;
+}
+.series-line span { flex:1 }
+.series-card .home-article-title { padding:.7rem 0 .25rem; text-wrap:balance }
+.series-card .epigraph { font-size:1rem; line-height:1.8; margin:.25rem 0 .85rem; color:var(--second-text-color) }
+.series-card .issue-links { display:flex; align-items:baseline; flex-wrap:wrap; gap:.3rem 1.3rem }
+.series-card .issue-links a { font-size:.93rem; padding:.35rem 0; color:var(--third-text-color) }
+.series-card .issue-links a:first-child { color:var(--first-text-color); font-weight:600; border-bottom:1px solid #bf7949aa }
+.series-card .issue-links a:hover, .series-mark:hover { color:var(--primary-color) }
+.series-mark { margin:1.4rem 2rem -.6rem; width:fit-content }
+.reading-order { margin:1.4rem 2rem; display:flex; gap:1.2em; justify-content:space-between; line-height:1.6 }
+.reading-order a:last-child:not(:only-child) {text-align:right}
+.reading-order a:last-child:not(:only-child) small {justify-content:end}
+.article-content.dialogue h3 { scroll-margin-top:5rem; font-size:1.18rem; line-height:1.6; margin:2rem 0 1rem }
+.article-content.dialogue h3 + .speaker { margin-top:.8rem }
+.article-content.dialogue .mars-photo { margin:1.25rem 0 }
+.article-content.dialogue .mars-photo img { max-width:100%; width:100%; height:auto }
+.mars-photo figcaption { text-align:center; font-size:.85rem; color:var(--third-text-color) }
+.edition-links a:last-child { margin-left:0 }
+.edition-links a:last-child::before { display:none }
+.edition-links a:nth-child(3) { margin-left:auto }
+@media(max-width:768px) {
+  .edition-links { justify-content:space-between; gap:.5rem; font-size:.89rem }
+  .edition-links a:nth-child(3) { margin-left:0 }
+  .series-mark,.reading-order { margin-left:.5rem; margin-right:.5rem }
+  .reading-order { font-size:.9rem }
+  .chapter-list ol ol { padding-top:0; font-size:.92em }
+}
+@media(max-width:420px){
+  .series-line time { display:none }
+  .series-line { font-size:.8rem }
+  .series-card .issue-links { gap:.2rem .85rem }
+  .series-card:first-child .issue-links a:first-child { flex-basis:100%; border-bottom:0 }
+}
+.article-epigraph { padding:0 2rem; margin:.25rem 0 1.5rem; font-size:1.02rem; line-height:1.75; color:var(--third-text-color) }
+@media(max-width:640px) { .article-epigraph {padding:0 .5rem} }
+.book-title { font-size:clamp(2.1rem,6vw,3rem); margin:.8em 0 .5em }
+.book-list { list-style:none; margin:0 0 1rem; padding:0 }
+.book-list li { border-top:1px solid var(--rule); padding:1rem 0 }
+.book-list li:last-child { border-bottom:1px solid var(--rule) }
+.book-list a { display:grid; grid-template-columns:9rem 1fr; align-items:baseline; text-decoration:none; gap:.2rem .5rem }
+.book-list small,.book-list span,.skip-letters,.book-section .epigraph { color:var(--third-text-color); font-size:.92rem; line-height:1.65 }
+.book-list span { grid-column:2 }
+.book-list strong { font:600 1.22rem/1.5 "Songti SC","Noto Serif CJK SC",serif }
+.book-list a:hover strong { text-decoration:underline; text-decoration-color:#bc7747; text-underline-offset:.3em }
+.book-section { margin-top:5rem; scroll-margin-top:2rem; break-before:page }
+.book-section .epigraph { margin-bottom:1.5em; font-size:1.02rem }
+@media (max-width:610px) {
+  .book-list a { display:flex; flex-direction:column; gap:.3rem }
+  .book-list strong { font-size:1.08rem }
+  .book-list li { padding:.85rem 0 }
+}
+
+@media(max-width:450px) {
+  .series-card .issue-links a {font-size:.9rem}
+  .series-card .home-article-title a {text-wrap:balance}
+  .article-content.dialogue h2 {text-wrap:balance}
+}
+.mars-photo figcaption a {display:inline-block}
+.article-content.dialogue .part-marker {
+  display:flex; gap:.85em; align-items:center; color:var(--third-text-color);
+  scroll-margin-top:6rem; font-size:.88rem; margin:3.2em 0 .8em;
+}
+.part-marker::after {content:""; height:1px; background:var(--border-color); flex:1}
+.part-marker b { color:var(--first-text-color); font-weight:600 }
+.article-content.dialogue .part-marker+h2 {margin-top:.7em}
+.article-content.dialogue .part-end { text-align:center; margin:3rem auto 1.2rem; font-size:.92rem; color:var(--third-text-color) }
+.part-links { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; margin:.6rem 2rem 0; font-size:.9rem }
+.part-links a {color:var(--third-text-color);padding:.35rem 0}
+.part-links a:last-child {font-weight:600;color:var(--first-text-color)}
+.part-links a:hover {text-decoration:underline}
+@media (max-width:768px){.part-links {margin:.5rem .5rem 0;gap:.2rem .9rem}}

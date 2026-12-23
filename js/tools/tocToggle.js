@@ -47,12 +47,3 @@ export function initTocToggle() {
   TocToggle.initToggleBarButton();
   return TocToggle;
 }
-
-// Event listeners
-try {
-  swup.hooks.on("page:view", () => {
-    initTocToggle();
-  });
-} catch (e) {}
-
-document.addEventListener("DOMContentLoaded", initTocToggle);

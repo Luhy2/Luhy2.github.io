@@ -8,7 +8,12 @@ export const navigationState = {
   isNavigating: false,
 };
 
+let scrollEvents;
 export default function initUtils() {
+  // Swup replaces the article on navigation. Bind once per page, never on scroll.
+  scrollEvents?.abort();
+  scrollEvents = new AbortController();
+  const toc = theme.articles.toc.enable ? initTOC() : null;
   const utils = {
     html_root_dom: document.querySelector("html"),
     pageContainer_dom: document.querySelector(".page-container"),
@@ -88,32 +93,18 @@ export default function initUtils() {
 
     // register window scroll event
     registerWindowScroll() {
+      const options = { passive: true, signal: scrollEvents.signal };
       window.addEventListener("scroll", () => {
         this.updateScrollStyle();
-        this.updateTOCScroll();
-        this.updateNavbarShrink();
-        // this.updateHomeBannerBlur();
+        toc?.updateActiveTOCLink();
+        if (!navigationState.isNavigating) navbarShrink.shrink();
         this.updateAutoHideTools();
-      });
+      }, options);
       window.addEventListener(
         "scroll",
         this.debounce(() => this.updateHomeBannerBlur(), 20),
+        options,
       );
-    },
-
-    updateTOCScroll() {
-      if (
-        theme.articles.toc.enable &&
-        initTOC().hasOwnProperty("updateActiveTOCLink")
-      ) {
-        initTOC().updateActiveTOCLink();
-      }
-    },
-
-    updateNavbarShrink() {
-      if (!navigationState.isNavigating) {
-        navbarShrink.init();
-      }
     },
 
     debounce(func, delay) {

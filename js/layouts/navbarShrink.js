@@ -7,13 +7,12 @@ export const navbarShrink = {
   navbarHeight: 0,
 
   init() {
+    this.navbarDom = document.querySelector(".navbar-container");
+    this.isnavbarShrink = document.body.classList.contains("navbar-shrink");
     this.navbarHeight = this.navbarDom.getBoundingClientRect().height;
     this.shrink();
     this.togglenavbarDrawerShow();
     this.toggleSubmenu();
-    window.addEventListener("scroll", () => {
-      this.shrink();
-    });
   },
 
   shrink() {
