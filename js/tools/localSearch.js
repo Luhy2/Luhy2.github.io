@@ -104,19 +104,7 @@ export default function initLocalSearch() {
     let resultItems = [];
     if (searchText.length > 0) {
       // Perform local searching
-      datas.forEach(({ title, content, url, alternate }) => {
-        // Both readings belong to one post. Prefer the edition matching the query.
-        if (alternate) {
-          const score = text => {
-            const lower = text.toLowerCase();
-            return keywords.filter(word => word && lower.includes(word)).length;
-          };
-          if (score(alternate.content) > score(content)) {
-            content = alternate.content;
-            url = alternate.url;
-            title += " · 自述版";
-          }
-        }
+      datas.forEach(({ title, content, url }) => {
         let titleInLowerCase = title.toLowerCase();
         let contentInLowerCase = content.toLowerCase();
         let indexOfTitle = [];
@@ -258,12 +246,7 @@ export default function initLocalSearch() {
                 .parseFromString(res, "text/xml")
                 .querySelectorAll("entry"),
             ].map((element) => {
-              const other = element.querySelector("alternate");
               return {
-                alternate: other && {
-                  content: other.textContent.trim(),
-                  url: other.getAttribute("url"),
-                },
                 title: element.querySelector("title").textContent,
                 content: element.querySelector("content").textContent,
                 url: element.querySelector("url").textContent,
