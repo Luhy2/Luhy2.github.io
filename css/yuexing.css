@@ -248,16 +248,7 @@ dialog.letter-view {
   .article-content.dialogue h2 {text-wrap:balance}
 }
 .mars-photo figcaption a {display:inline-block}
-.article-content.dialogue .part-marker {
-  display:flex; gap:.85em; align-items:center; color:var(--third-text-color);
-  scroll-margin-top:6rem; font-size:.88rem; margin:3.2em 0 .8em;
-}
-.part-marker::after {content:""; height:1px; background:var(--border-color); flex:1}
-.part-marker b { color:var(--first-text-color); font-weight:600 }
-.article-content.dialogue .part-marker+h2 {margin-top:.7em}
-.article-content.dialogue .part-end { text-align:center; margin:3rem auto 1.2rem; font-size:.92rem; color:var(--third-text-color) }
-.part-links { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; margin:.6rem 2rem 0; font-size:.9rem }
-.part-links a {color:var(--third-text-color);padding:.35rem 0}
-.part-links a:last-child {font-weight:600;color:var(--first-text-color)}
-.part-links a:hover {text-decoration:underline}
-@media (max-width:768px){.part-links {margin:.5rem .5rem 0;gap:.2rem .9rem}}
+
+.reading-anchor {display:block; scroll-margin-top:6rem}
+.edition-links a:nth-child(2):last-child {margin-left:0}
+.series-card:first-child .issue-links a:first-child {flex-basis:auto}
