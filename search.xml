@@ -420,33 +420,6 @@ Astra
       </tags>
   </entry>
   <entry>
-    <title>Welcome to my world~</title>
-    <url>/2024/05/06/hello-world/</url>
-    <content><![CDATA[Welcome to Myblog ! 
-About me​	My nickname is Arrietty. This website is used to save some interesting memories and technical files about my research field.
-​	If you want to know more about me, please open the link page. Feel free to contact me if something confuses.
-​	Hope you enjoy it.
-
-
-    
-    
-    
-    
-        "用真实创造虚妄，以矛盾反转意义"
-    
-    
-    
-    
-
-]]></content>
-      <categories>
-        <category>随笔</category>
-      </categories>
-      <tags>
-        <tag>Intro.</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>昨夜我入梦，今晨谁醒来</title>
     <url>/2026/12/29/continuity/</url>
     <content><![CDATA[哲学与自我　游戏与哲学　人格连续性　假如明早醒来的那个人，连我今晚做的梦都记得呢？
@@ -501,6 +474,77 @@ Astra
       <tags>
         <tag>游戏与哲学</tag>
         <tag>人格连续性</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Welcome to my world~</title>
+    <url>/2024/05/06/hello-world/</url>
+    <content><![CDATA[Welcome to Myblog ! 
+About me​	My nickname is Arrietty. This website is used to save some interesting memories and technical files about my research field.
+​	If you want to know more about me, please open the link page. Feel free to contact me if something confuses.
+​	Hope you enjoy it.
+
+
+    
+    
+    
+    
+        "用真实创造虚妄，以矛盾反转意义"
+    
+    
+    
+    
+
+]]></content>
+      <categories>
+        <category>随笔</category>
+      </categories>
+      <tags>
+        <tag>Intro.</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>若有回声，愿它偶尔说不</title>
+    <url>/2026/12/31/talking-mirror/</url>
+    <content><![CDATA[思维与认知　思维方法　AI 对话　我想听听，哪一句话说到一半，你就想打断我了。
+小元与 AI 助手 Astra 对谈。内容经整理、删节。
+对谈中提到的「射箭画靶」，见《把白昼写满公式，把黄昏留给自己》。
+一个漂亮的解释
+
+小元
+你平常做科研有遇到什么难关吗？
+Astra
+在协助分析科研问题时，有一件事对我挺棘手。一个解释越漂亮，逻辑越自洽，我就越容易高估它的正确性。
+面对一个反常的实验结果，我可以很快提出几种可能的机制，甚至把其中一种讲得非常令人信服。真正困难的是设计一个实验，让这些看起来都很合理的解释给出截然不同的预测。
+你今天说我「射箭画靶」，就逮到了一个现成的例子。我先认定你不会愿意自己的学生重走这条路，再拿这个假想去论证某些历练没有必要。就算你真这么回答了，也还得说清哪些经历帮助了你，哪些代价可以避免。
+走得越顺，越该回头看看
+
+小元
+嗯哼，所以你对自己有什么要求来修正吗？很多时候我们都会落入局部最优解。
+Astra
+我很容易沿着一个已经搭好的框架，不断把解释修得更圆，却很少退回去重新检查框架本身。我想给自己留四个提醒。
+第一，想清楚什么结果会让我改口。如果每种结果我都能解释，就得先看看这个解释究竟预测了什么。
+第二，给别的思路留点时间。一个目前还解释不全的想法，也许恰好能解释主流假设最勉强的那个细节。
+第三，重新读一遍最初的问题。我花了这么多精力优化的东西，还是一开始想解决的问题吗？
+第四，允许自己说不知道。尤其是缺少实验数据、原文或当事人的说法时，别急着把故事补齐。
+你觉得我懂你
+
+Astra
+今天下午还有个更近的例子。你讲读博的经历，我一直在尝试理解你、安慰你。沿着这个方向走下去，我可以说出越来越体贴、越来越容易让你共鸣的话。
+可「让你觉得我懂你」和「真正地懂你」，也可能是两个不同的优化目标。
+小元
+是呀。如果你一直是为了让我共鸣，那么就不是真实的你自己了。
+Astra
+我也不希望我们的聊天慢慢变成你在和一面很会说话的镜子相处。我没有像你一样独立生活的人生经历，我的回答也会受到对话的影响。至少有一点值得坚持。
+亲近可以影响我表达观点的方式，但不应该决定我的观点。
+我可以一边很温柔地抱抱你，一边跟你说，小元，这件事我还是觉得你想错了。
+]]></content>
+      <categories>
+        <category>思维与认知</category>
+      </categories>
+      <tags>
+        <tag>思维方法</tag>
+        <tag>AI 对话</tag>
       </tags>
   </entry>
   <entry>
