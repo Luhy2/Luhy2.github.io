@@ -184,16 +184,16 @@ export default function initLocalSearch() {
           let resultItem = "";
 
           if (slicesOfTitle.length !== 0) {
-            resultItem += `<li><a href="${url}" class="search-result-title">${highlightKeyword(
+            resultItem += `<li><a data-no-swup href="${url}" class="search-result-title">${highlightKeyword(
               title,
               slicesOfTitle[0],
             )}</a>`;
           } else {
-            resultItem += `<li><a href="${url}" class="search-result-title">${title}</a>`;
+            resultItem += `<li><a data-no-swup href="${url}" class="search-result-title">${title}</a>`;
           }
 
           slicesOfContent.forEach((slice) => {
-            resultItem += `<a href="${url}"><p class="search-result">${highlightKeyword(
+            resultItem += `<a data-no-swup href="${url}"><p class="search-result">${highlightKeyword(
               content,
               slice,
             )}...</p></a>`;
